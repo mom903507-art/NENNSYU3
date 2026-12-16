@@ -1,0 +1,6 @@
+{
+  "name": "年収の壁＆手取りシミュレーター",
+  "description": "パート・アルバイト・副業の103万・106万・130万・150万円の壁と実質手取り額、働き損ゾーンをリアルタイムで計算できるWebツール。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
